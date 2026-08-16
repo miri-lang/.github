@@ -32,4 +32,4 @@ println(f"{host[0]} {host[1]} {host[2]} {host[3]}")   // 6.0 8.0 10.0 12.0
 - **[GPU programming guide](https://miri-lang.org/docs/gpu/)** — residency, `forall`, on-device reduction, shared memory, atomics, interactive `gpu frame` loops.
 - **[GPU playground](https://miri-lang.org/gpu-demos/)** — every demo with its full source.
 
-Miri is a standalone language and compiler with its own syntax, type system and toolchain. It is alpha: you build it from source today, and the [compiler repo](https://github.com/miri-lang/miri) tracks what works in each release. Apache-2.0.
+Miri is a standalone language and compiler with its own syntax, type system and toolchain. It is in beta and not production ready — the current release is v0.5.0-beta.3, there are no prebuilt binaries yet, so you build it from source, and each [release](https://github.com/miri-lang/miri/releases) records what changed. Apache-2.0.
