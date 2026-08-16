@@ -20,7 +20,7 @@ println(f"{host[0]} {host[1]} {host[2]} {host[3]}")   // 6.0 8.0 10.0 12.0
 
 ## Repositories
 
-| | |
+| Repository | What it is |
 |---|---|
 | **[miri](https://github.com/miri-lang/miri)** | The language and compiler — frontend, type checker, MIR, Cranelift and WGSL backends, standard library. |
 | **[miri-lang.org](https://github.com/miri-lang/miri-lang.org)** | The website: documentation, the language and GPU guides, and the live demos. |
