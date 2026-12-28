@@ -25,7 +25,7 @@ println(f"{result[0]} {result[1]} {result[2]} {result[3]}")   // 6.0 8.0 10.0 12
 | **[miri](https://github.com/miri-lang/miri)** | The language and compiler — frontend, type checker, MIR, Cranelift and WGSL backends, standard library. |
 | **[miri-lang.org](https://github.com/miri-lang/miri-lang.org)** | The website: documentation, the language and GPU guides, and the live demos. |
 | **[miri-algorithms](https://github.com/miri-lang/miri-algorithms)** | Classic algorithms and data structures written in Miri, each with tests. |
-| **[afkade](https://github.com/miri-lang/afkade)** | A browser arcade game written in Miri and computed on the GPU. |
+| **[lumbolt](https://github.com/miri-lang/lumbolt)** | A browser arcade game written in Miri and computed on the GPU. |
 | **[vsc-extension](https://github.com/miri-lang/vsc-extension)** | Visual Studio Code extension — syntax highlighting and editor support. |
 
 ## Start here
